@@ -1,4 +1,6 @@
-**Game ID:** PCSG00478
+(KLAP!! banner.png)
+
+**GameID:** PCSG00478
 
 ## Please note
 
