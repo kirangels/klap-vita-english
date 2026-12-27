@@ -1,4 +1,4 @@
-(KLAP!! banner.png)
+![KLAP!! banner](KLAP!!%20banner.png)
 
 **GameID:** PCSG00478
 
